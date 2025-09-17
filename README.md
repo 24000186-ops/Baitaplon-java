@@ -25,6 +25,6 @@
 Đây là project bài tập lớn môn JAVA.  
 Báo cáo chi tiết có thể xem tại link sau:
 
-👉 [Xem báo cáo tại Google Drive]([https://drive.google.com/file/d/xxxxxx/view?usp=sharing](https://drive.google.com/drive/folders/1R6GgeXbX6wyuc6lQPSijMpSJlSgmPoXD?hl=vi))
+👉 [Xem báo cáo tại Google Drive](https://drive.google.com/drive/folders/1R6GgeXbX6wyuc6lQPSijMpSJlSgmPoXD?hl=vi)
 
 ---
